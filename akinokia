@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" 
+"http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+  <card id="main" title="Привет от Nokia 1310">
+    <p>Добро пожаловать на мой мини-сайт!</p>
+    <p>Выберите опцию:</p>
+    <do type="accept" label="О сайте">
+      <go href="#about"/>
+    </do>
+    <do type="accept" label="Контакты">
+      <go href="#contact"/>
+    </do>
+  </card>
+
+  <card id="about" title="О сайте">
+    <p>Это простой WAP-сайт для старых телефонов Nokia.</p>
+    <p><a href="#main">Вернуться назад</a></p>
+  </card>
+
+  <card id="contact" title="Контакты">
+    <p>Email: example@email.com</p>
+    <p><a href="#main">Вернуться назад</a></p>
+  </card>
+</wml>
